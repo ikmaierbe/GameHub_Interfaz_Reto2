@@ -1,0 +1,29 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GameHubWPF", "GameHubWPF.csproj", "{B74D830A-ECDE-4AB6-9973-3739F741DFB4}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "InstaladorGameHub", "..\InstaladorGameHub\InstaladorGameHub.vdproj", "{DABBE5B2-7853-0AD9-F6F4-06AD81545D0D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B74D830A-ECDE-4AB6-9973-3739F741DFB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B74D830A-ECDE-4AB6-9973-3739F741DFB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B74D830A-ECDE-4AB6-9973-3739F741DFB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B74D830A-ECDE-4AB6-9973-3739F741DFB4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DABBE5B2-7853-0AD9-F6F4-06AD81545D0D}.Debug|Any CPU.ActiveCfg = Debug
+		{DABBE5B2-7853-0AD9-F6F4-06AD81545D0D}.Release|Any CPU.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C6A6E0BF-738C-45D7-9A53-E7CB0CF301E1}
+	EndGlobalSection
+EndGlobal

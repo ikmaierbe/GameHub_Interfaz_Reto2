@@ -1,0 +1,59 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ikmaierbe24\\Documents\\2. DAM\\2_RETO\\INTERFACES\\GameHubWPF\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B74D830A-ECDE-4AB6-9973-3739F741DFB4}|GameHubWPF.csproj|c:\\users\\ikmaierbe24\\documents\\2. dam\\2_reto\\interfaces\\gamehubwpf\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B74D830A-ECDE-4AB6-9973-3739F741DFB4}|GameHubWPF.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B74D830A-ECDE-4AB6-9973-3739F741DFB4}|GameHubWPF.csproj|C:\\Users\\ikmaierbe24\\Documents\\2. DAM\\2_RETO\\INTERFACES\\GameHubWPF\\mainwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B74D830A-ECDE-4AB6-9973-3739F741DFB4}|GameHubWPF.csproj|solutionrelative:mainwindow.xaml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\ikmaierbe24\\Documents\\2. DAM\\2_RETO\\INTERFACES\\GameHubWPF\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\ikmaierbe24\\Documents\\2. DAM\\2_RETO\\INTERFACES\\GameHubWPF\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAIsBAAAAAAAAAAAAAI4BAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T08:10:40.651Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\ikmaierbe24\\Documents\\2. DAM\\2_RETO\\INTERFACES\\GameHubWPF\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\ikmaierbe24\\Documents\\2. DAM\\2_RETO\\INTERFACES\\GameHubWPF\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAAAOEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-08T09:33:11.621Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
